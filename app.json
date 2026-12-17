@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "RASOI",
+    "slug": "rasoi-recipe-finder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFF8F2",
+    "android": {
+      "package": "com.rasoi.recipefinder"
+    }
+  }
+}
